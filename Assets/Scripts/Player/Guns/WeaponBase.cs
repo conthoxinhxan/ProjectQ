@@ -1,3 +1,4 @@
+using System;
 using Unity.VisualScripting.FullSerializer;
 using UnityEngine;
 
@@ -22,5 +23,6 @@ public abstract class WeaponBase : MonoBehaviour
     }
 
     public abstract void Fire();
-    public abstract void Reload();
+    public abstract void RequireReload(Action OnReloadStart = null, Action<float> Reloading = null, Action OnReloadDone = null, Action OnCancel = null);
+    public abstract void CancelAction();
 }

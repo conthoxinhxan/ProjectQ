@@ -39,6 +39,7 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
+        _currentWeapon.CancelAction();
         _currentWeapon.gameObject.SetActive(false);
         _currentWeapon = Weapons[index];
         _currentWeapon.gameObject.SetActive(true);
@@ -79,7 +80,8 @@ public class PlayerController : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.R))
         {
-            _currentWeapon.Reload();
+            var reloadPanel = UIManager.Instance.ReloadPanel;
+            _currentWeapon.RequireReload(reloadPanel.OnStartReload, reloadPanel.Reloading, reloadPanel.OnReloadDone, reloadPanel.OnCancel);
         }
     }
 
