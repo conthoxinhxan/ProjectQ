@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4575713738074551550
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5840711062402899033}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5840711062402899033
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4575713738074551550}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -1.353, y: 0.018, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6965076340076511773}
+  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
+--- !u!1001 &7431596318209893878
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+      propertyPath: m_Name
+      value: Zastava M17
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -8700617353114198275, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+    - {fileID: 65702495048144492, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5840711062402899033}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -1111882841035093442}
+  m_SourcePrefab: {fileID: 100100000, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+--- !u!4 &6965076340076511773 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+  m_PrefabInstance: {fileID: 7431596318209893878}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7774124090147559591 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: d8419729dbf4172408e6a7a4dac6372f, type: 3}
+  m_PrefabInstance: {fileID: 7431596318209893878}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-1111882841035093442
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7774124090147559591}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e82842ca4a12fb643a590b218697d7d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RifleGun
+  WeaponSo: {fileID: 11400000, guid: 885f8331cbab9104797bcd3017826d9f, type: 2}
+  BulletPrefab: {fileID: 1434937673330144882, guid: 6909515fa6398b342a5e6dcd74f7cf89, type: 3}
+  ShootPoint: {fileID: 5840711062402899033}
