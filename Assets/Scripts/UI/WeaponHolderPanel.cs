@@ -18,7 +18,7 @@ public class WeaponHolderPanel : MonoBehaviour
         }
     }
 
-    public void OnSelectedWeaponChange(WeaponBase weapon)
+    public void OnSelectedWeaponChanged(WeaponBase weapon)
     { 
         foreach (var w in _weaponHolder)
         {

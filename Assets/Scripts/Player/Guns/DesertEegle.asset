@@ -17,8 +17,8 @@ MonoBehaviour:
   FireRate: 1
   BulletSpeed: 0.3
   Ammo: 7
-  Mag: 5
-  AmmoPool: 7
+  Mag: 0
+  AmmoPool: 100
   ReloadTime: 2
   CanSpray: 0
   WeaponType: 0

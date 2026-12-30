@@ -19,9 +19,9 @@ public class Bullet : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.CompareTag("Enemy"))
+        if (other.GetComponent<IDamageable>() != null)
         {
-            other.GetComponent<Enemy>().TakeDamage(Damage);
+            other.GetComponent<IDamageable>().TakeDamage(Damage);
         }
 
         Destroy(gameObject);

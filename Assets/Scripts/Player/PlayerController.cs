@@ -17,6 +17,8 @@ public class PlayerController : MonoBehaviour
     private WeaponBase _currentWeapon;
     private int _weaponIndex;
 
+    private int _money = 0;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -32,8 +34,8 @@ public class PlayerController : MonoBehaviour
         }
 
         UIManager.Instance.WeaponHolderPanel.Initialize(Weapons);
-        OnSelectWeaponChanged += UIManager.Instance.WeaponHolderPanel.OnSelectedWeaponChange;
-        UIManager.Instance.WeaponHolderPanel.OnSelectedWeaponChange(_currentWeapon);
+        OnSelectWeaponChanged += UIManager.Instance.WeaponHolderPanel.OnSelectedWeaponChanged;
+        UIManager.Instance.WeaponHolderPanel.OnSelectedWeaponChanged(_currentWeapon);
     }
 
     public void SwitchWeapon(int index)
@@ -114,5 +116,16 @@ public class PlayerController : MonoBehaviour
     public void Fire()
     {
         _currentWeapon.Fire();
+    }
+
+    public void CollectItem(ItemSO item)
+    {
+        switch (item.ItemType) {
+            case ItemType.Money :
+                _money += item.Ammout;
+                Debug.Log(_money.ToString());
+                break;
+        }
+
     }
 }
