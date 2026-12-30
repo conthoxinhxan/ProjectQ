@@ -4,12 +4,13 @@ public class UIManager : MonoBehaviour
 {
     public PlayerController Player;
     public ReloadPanel ReloadPanel;
+    public WeaponHolderPanel WeaponHolderPanel;
 
     public static UIManager Instance => _instance;
 
     private static UIManager _instance;
 
-    void Start()
+    void Awake()
     {
         if (_instance == null)
         {

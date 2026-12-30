@@ -14,4 +14,6 @@ public class WeaponSO : ScriptableObject
     public bool CanSpray;
     // public GameObject Bullet;
     public WeaponType WeaponType;
+
+    public Sprite WeaponIcon;
 }

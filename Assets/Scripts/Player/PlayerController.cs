@@ -1,5 +1,5 @@
+using System;
 using System.Collections.Generic;
-using UnityEditor.MPE;
 using UnityEngine;
 
 public class PlayerController : MonoBehaviour
@@ -8,12 +8,12 @@ public class PlayerController : MonoBehaviour
     public Bullet BulletPrefab;
     public Transform ShootPoint;
     public List<WeaponBase> Weapons = new();
+    public Action<WeaponBase> OnSelectWeaponChanged;
 
     private Rigidbody _rb;
     private Vector3 _moveDirection;
     private Vector3 _lookRotation;
     private Camera _cam;
-
     private WeaponBase _currentWeapon;
     private int _weaponIndex;
 
@@ -30,6 +30,10 @@ public class PlayerController : MonoBehaviour
         {
             Weapons[i].gameObject.SetActive(_weaponIndex == i);
         }
+
+        UIManager.Instance.WeaponHolderPanel.Initialize(Weapons);
+        OnSelectWeaponChanged += UIManager.Instance.WeaponHolderPanel.OnSelectedWeaponChange;
+        UIManager.Instance.WeaponHolderPanel.OnSelectedWeaponChange(_currentWeapon);
     }
 
     public void SwitchWeapon(int index)
@@ -44,6 +48,8 @@ public class PlayerController : MonoBehaviour
         _currentWeapon = Weapons[index];
         _currentWeapon.gameObject.SetActive(true);
         _weaponIndex = index;
+
+        OnSelectWeaponChanged?.Invoke(Weapons[index]);
     }
 
     // Update is called once per frame
